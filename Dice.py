@@ -15,7 +15,5 @@ while True:
     else:
         print('Invalid choice')
 
-
-
-
+    print('Im gay')
 
